@@ -1,0 +1,51 @@
+{
+  "status": "success",
+  "sumber_platform": [
+    {
+      "Sumber Platform": "Google Ads",
+      "Visitors": 2000,
+      "Leads": 800,
+      "Exam Takers": 400,
+      "Registered": 250,
+      "Enrolled (Students)": 200,
+      "Final Conversion Rate": 0.1
+    },
+    {
+      "Sumber Platform": "Instagram",
+      "Visitors": 2400,
+      "Leads": 1300,
+      "Exam Takers": 500,
+      "Registered": 320,
+      "Enrolled (Students)": 240,
+      "Final Conversion Rate": 0.1
+    },
+    {
+      "Sumber Platform": "Website",
+      "Visitors": 1400,
+      "Leads": 750,
+      "Exam Takers": 310,
+      "Registered": 210,
+      "Enrolled (Students)": 165,
+      "Final Conversion Rate": 0.11785714285714285
+    },
+    {
+      "Sumber Platform": "Facebook",
+      "Visitors": 800,
+      "Leads": 450,
+      "Exam Takers": 220,
+      "Registered": 100,
+      "Enrolled (Students)": 65,
+      "Final Conversion Rate": 0.08125
+    },
+    {
+      "Sumber Platform": "Tiktok",
+      "Visitors": 600,
+      "Leads": 300,
+      "Exam Takers": 110,
+      "Registered": 60,
+      "Enrolled (Students)": 50,
+      "Final Conversion Rate": 0.08333333333333333
+    }
+  ],
+  "step_funnel": []
+}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Dashboard Analisis Funnel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 min-h-screen flex items-center justify-center p-4">
+
+    <div class="bg-white rounded-2xl shadow-xl border border-slate-100 w-full max-w-md p-8 md:p-10 transition-all duration-300 hover:shadow-2xl">
+        
+        <div class="text-center mb-8">
+            <div class="inline-flex items-center justify-center w-14 h-14 rounded-xl bg-gradient-to-tr from-blue-600 to-indigo-500 text-white text-2xl shadow-md mb-4 animate-bounce">
+                <i class="fa-solid fa-chart-pie"></i>
+            </div>
+            <h2 class="text-2xl font-bold text-slate-800 tracking-tight">Selamat Datang Kembali</h2>
+            <p class="text-sm text-slate-400 mt-1">Silakan masuk untuk mengakses data funnel rekrutmen</p>
+        </div>
+
+        <form action="#" method="POST" class="space-y-6">
+            
+            <div>
+                <label for="username" class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2">Username / Email</label>
+                <div class="relative">
+                    <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-400">
+                        <i class="fa-solid fa-user text-sm"></i>
+                    </div>
+                    <input type="text" id="username" name="username" required
+                        class="w-full pl-10 pr-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm text-slate-700 placeholder-slate-400 focus:outline-none focus:border-blue-500 focus:bg-white focus:ring-4 focus:ring-blue-100 transition-all duration-200" 
+                        placeholder="Masukkan username atau email...">
+                </div>
+            </div>
+
+            <div>
+                <div class="flex justify-between items-center mb-2">
+                    <label for="password" class="block text-xs font-semibold uppercase tracking-wider text-slate-500">Password</label>
+                    <a href="#" class="text-xs font-medium text-blue-600 hover:text-blue-700 hover:underline transition-all">Lupa Password?</a>
+                </div>
+                <div class="relative">
+                    <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-400">
+                        <i class="fa-solid fa-lock text-sm"></i>
+                    </div>
+                    <input type="password" id="password" name="password" required
+                        class="w-full pl-10 pr-10 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm text-slate-700 placeholder-slate-400 focus:outline-none focus:border-blue-500 focus:bg-white focus:ring-4 focus:ring-blue-100 transition-all duration-200" 
+                        placeholder="••••••••">
+                    <button type="button" class="absolute inset-y-0 right-0 pr-3 flex items-center text-slate-400 hover:text-slate-600 transition-all">
+                        <i class="fa-solid fa-eye text-sm"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="flex items-center">
+                <input type="checkbox" id="remember" name="remember" 
+                    class="w-4 h-4 text-blue-600 border-slate-300 rounded focus:ring-blue-500 accent-blue-600 cursor-pointer">
+                <label for="remember" class="ml-2 text-xs font-medium text-slate-500 cursor-pointer select-none">Ingat akun saya di perangkat ini</label>
+            </div>
+
+            <div>
+                <button type="submit" 
+                    class="w-full py-3 px-4 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-semibold rounded-xl text-sm shadow-lg shadow-blue-200 hover:shadow-xl hover:shadow-blue-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 transform active:scale-[0.98] transition-all duration-150">
+                    Masuk ke Dashboard <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                </button>
+            </div>
+        </form>
+
+        <div class="text-center mt-8 pt-6 border-t border-slate-100">
+            <p class="text-xs text-slate-400">Belum punya akun tim? 
+                <a href="#" class="font-semibold text-blue-600 hover:text-blue-700 hover:underline transition-all">Hubungi Admin</a>
+            </p>
+        </div>
+
+    </div>
+
+</body>
+</html>

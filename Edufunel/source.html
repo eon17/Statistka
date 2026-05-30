@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EduFunnel Dashboard</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="source.css" />
+
+    <style></style>
+  </head>
+  <body>
+    <aside>
+      <div class="logo">EduFunnel</div>
+      <nav>
+        <a href="dashboard.html" class="nav-item">
+          <i class="fa-solid fa-table-cells-large"></i> OVERVIEW
+        </a>
+        <a href="source.html" class="nav-item active">
+          <i class="fa-solid fa-share-nodes"></i> SOURCES
+        </a>
+        <a href="funnel.html" class="nav-item">
+          <i class="fa-solid fa-filter"></i> FUNNELS
+        </a>
+        <a href="settings.html" class="nav-item">
+          <i class="fa-solid fa-gear"></i> SETTINGS
+        </a>
+      </nav>
+    </aside>
+
+    <main class="main-wrapper">
+      <header>
+        <div class="search-container">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" placeholder="Cari analytics..." />
+        </div>
+        <div class="header-actions">
+          <div class="notif-wrapper" id="notif-wrapper">
+            <div class="notif-icon-container" id="notif-btn">
+              <i class="fa-regular fa-bell"></i>
+              <span class="notif-badge" id="notif-badge" style="display: none"
+                >0</span
+              >
+            </div>
+
+            <div class="notif-popup" id="notif-popup">
+              <div class="notif-header">
+                <h4>Notifications</h4>
+                <a href="#">Mark all as read</a>
+              </div>
+
+              <div class="notif-body" id="notif-list">
+                <div
+                  style="padding: 40px 20px; text-align: center; color: #64748b"
+                >
+                  <i
+                    class="fa-regular fa-bell-slash"
+                    style="font-size: 32px; margin-bottom: 12px; color: #334155"
+                  ></i>
+                  <p style="font-size: 13px">Belum ada notifikasi baru.</p>
+                </div>
+              </div>
+
+              <div class="notif-footer">
+                <a href="#">View All Notifications</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="profile-img">
+            <a href="settings.html"
+              ><img src="https://via.placeholder.com/35" alt="User"
+            /></a>
+          </div>
+        </div>
+      </header>
+
+      <div class="content">
+        <div class="page-header">
+          <div class="page-title">
+            <h2>Detail Sumber Trafik</h2>
+            <p>Metrik performa mendalam di seluruh saluran akuisisi.</p>
+          </div>
+          <div class="dash-actions">
+            <div class="heboh-dropdown">
+              <button class="btn-heboh" id="dropdown-btn">
+                <i class="fa-regular fa-calendar"></i>
+                <span id="selected-date">2026</span>
+                <i class="fa-solid fa-chevron-down chevron-icon"></i>
+              </button>
+
+              <ul class="dropdown-menu-heboh">
+                <li>
+                  <a href="#" data-value="2026">
+                    <i class="fa-solid fa-calendar-day"></i> 2026
+                  </a>
+                </li>
+                <li>
+                  <a href="#" data-value="2025">
+                    <i class="fa-solid fa-calendar-week"></i> 2025
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <button class="btn-primary" id="export-btn">
+              <i class="fa-solid fa-download"></i> EXPORT DATA
+            </button>
+          </div>
+        </div>
+
+        <div class="grid-top">
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title">
+                <i class="fa-solid fa-chart-simple"></i> Source Volume
+                Comparison
+              </div>
+              <div class="card-subtitle">Metric: Total Sessions</div>
+            </div>
+
+            <div class="bar-group">
+              <div class="bar-label">
+                <span>Website</span><span class="val">-</span>
+              </div>
+              <div class="bar-track">
+                <div
+                  class="bar-fill"
+                  style="width: 0%; background-color: #005f6b"
+                ></div>
+              </div>
+            </div>
+
+            <div class="bar-group">
+              <div class="bar-label">
+                <span>Instagram</span><span class="val">-</span>
+              </div>
+              <div class="bar-track">
+                <div
+                  class="bar-fill"
+                  style="width: 0%; background-color: #008f9f"
+                ></div>
+              </div>
+            </div>
+
+            <div class="bar-group">
+              <div class="bar-label">
+                <span>Google Ads</span><span class="val">-</span>
+              </div>
+              <div class="bar-track">
+                <div
+                  class="bar-fill"
+                  style="width: 0%; background-color: #00e0ff"
+                ></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="badge">TOP PERFORMER</div>
+            <div class="tp-title">Best Converting Channel</div>
+            <div class="tp-value">-</div>
+
+            <div class="tp-stats">
+              <div class="tp-stat-item">
+                <h4>-%</h4>
+                <p>CVR</p>
+              </div>
+              <div
+                style="width: 1px; background-color: var(--border-color)"
+              ></div>
+              <div class="tp-stat-item">
+                <h4>-</h4>
+                <p>Enrolled</p>
+              </div>
+            </div>
+
+            <div class="tp-footer">
+              <span>vs Previous Period</span>
+              <span class="trend-up"
+                ><i class="fa-solid fa-arrow-trend-up"></i> +2.4%</span
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="card table-card">
+          <div class="card-header" style="margin-bottom: 16px">
+            <div class="card-title" style="font-size: 14px">
+              Platform Breakdown
+            </div>
+          </div>
+
+          <div class="table-header-row">
+            <div>Source</div>
+            <div>Visitors</div>
+            <div>Leads</div>
+            <div>Enrolled</div>
+            <div>Conv Rate</div>
+            <div>Trend</div>
+          </div>
+
+          <div class="table-row">
+            <div class="source-name">
+              <div class="icon-box" style="background:rgba(99,102,241,0.25)"><i class="fa-solid fa-globe" style="color:#a5b4fc"></i></div> Website
+            </div>
+            <div>-</div>
+            <div>-</div>
+            <div>-</div>
+            <div class="mini-progress">
+              <span>-%</span>
+              <div class="mini-track">
+                <div class="mini-fill" style="width: 0%; background-color: rgba(255,255,255,0.7)"></div>
+              </div>
+            </div>
+            <div class="sparkline">
+              <div class="spark-bar" style="height: 40%"></div>
+              <div class="spark-bar" style="height: 60%"></div>
+              <div class="spark-bar" style="height: 100%"></div>
+              <div class="spark-bar" style="height: 80%"></div>
+              <div class="spark-bar" style="height: 50%"></div>
+            </div>
+          </div>
+
+          <div class="table-row">
+            <div class="source-name">
+              <div class="icon-box" style="background:rgba(168,85,247,0.25)"><i class="fa-brands fa-google" style="color:#c084fc"></i></div> Google Ads
+            </div>
+            <div>-</div>
+            <div>-</div>
+            <div>-</div>
+            <div class="mini-progress">
+              <span>-%</span>
+              <div class="mini-track">
+                <div class="mini-fill" style="width: 0%; background-color: #a78bfa"></div>
+              </div>
+            </div>
+            <div class="sparkline purple">
+              <div class="spark-bar" style="height: 60%"></div>
+              <div class="spark-bar" style="height: 40%"></div>
+              <div class="spark-bar" style="height: 70%"></div>
+              <div class="spark-bar" style="height: 100%"></div>
+              <div class="spark-bar" style="height: 90%"></div>
+            </div>
+          </div>
+
+          <div class="table-row">
+            <div class="source-name">
+              <div class="icon-box" style="background:rgba(236,72,153,0.25)"><i class="fa-brands fa-tiktok" style="color:#f472b6"></i></div> TikTok
+            </div>
+            <div>-</div>
+            <div>-</div>
+            <div>-</div>
+            <div class="mini-progress">
+              <span>-%</span>
+              <div class="mini-track">
+                <div
+                  class="mini-fill"
+                  style="width: 0%; background-color: #ec4899"
+                ></div>
+              </div>
+            </div>
+            <div class="sparkline gray">
+              <div class="spark-bar" style="height: 80%"></div>
+              <div class="spark-bar" style="height: 50%"></div>
+              <div class="spark-bar" style="height: 60%"></div>
+              <div class="spark-bar" style="height: 40%"></div>
+              <div class="spark-bar" style="height: 30%"></div>
+            </div>
+          </div>
+
+          <div class="table-footer">
+            <div>Showing 3 of 12 traffic sources</div>
+            <div class="pagination">
+              <i class="fa-solid fa-chevron-left"></i>
+              <i class="fa-solid fa-chevron-right"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid-bottom">
+          <div class="card stat-card">
+            <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
+            <div class="stat-val">-</div>
+            <div class="stat-label">Total Visitors</div>
+          </div>
+
+          <div class="card stat-card">
+            <div class="stat-icon"><i class="fa-solid fa-user-plus"></i></div>
+            <div class="stat-val">-</div>
+            <div class="stat-label">New Leads</div>
+          </div>
+
+          <div class="card stat-card">
+            <div class="stat-icon"><i class="fa-solid fa-certificate"></i></div>
+            <div class="stat-val">-</div>
+            <div class="stat-label">Enrolled</div>
+          </div>
+
+          <div class="card stat-card">
+            <div class="stat-icon"><i class="fa-solid fa-money-bill-trend-up"></i></div>
+            <div class="stat-val" id="est-revenue">$142k</div>
+            <div class="stat-label">Est. Revenue</div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        // Animasi bar fill
+        const bars = document.querySelectorAll(".bar-fill");
+        bars.forEach((bar) => {
+          const targetWidth = bar.style.width;
+          bar.style.width = "0";
+          setTimeout(() => { bar.style.width = targetWidth; }, 100);
+        });
+
+        // Dropdown smart positioning
+        const dropdownContainer = document.querySelector(".heboh-dropdown");
+        const dropdownBtn = document.getElementById("dropdown-btn");
+        const dropdownMenu = document.querySelector(".dropdown-menu-heboh");
+        const dropdownItems = document.querySelectorAll(".dropdown-menu-heboh a");
+        const selectedDateText = document.getElementById("selected-date");
+
+        function positionDropdown() {
+          const btnRect = dropdownBtn.getBoundingClientRect();
+          const menuWidth = 180;
+          let top = btnRect.bottom + 8;
+          let left = btnRect.left;
+          if (left + menuWidth > window.innerWidth - 8) left = window.innerWidth - menuWidth - 8;
+          if (left < 8) left = 8;
+          dropdownMenu.style.top = top + "px";
+          dropdownMenu.style.left = left + "px";
+        }
+
+        if (dropdownBtn) {
+          dropdownBtn.addEventListener("click", (e) => {
+            e.stopPropagation();
+            const isActive = dropdownContainer.classList.contains("active");
+            dropdownContainer.classList.toggle("active");
+            if (!isActive) positionDropdown();
+          });
+
+          document.addEventListener("click", (e) => {
+            if (!dropdownContainer.contains(e.target)) dropdownContainer.classList.remove("active");
+          });
+
+          dropdownItems.forEach((item) => {
+            item.addEventListener("click", (e) => {
+              e.preventDefault();
+              selectedDateText.textContent = e.currentTarget.getAttribute("data-value");
+              dropdownContainer.classList.remove("active");
+              dropdownBtn.style.transform = "scale(0.9)";
+              setTimeout(() => { dropdownBtn.style.transform = ""; }, 150);
+            });
+          });
+        }
+      });
+    </script>
+    <script src="source.js"></script>
+  </body>
+</html>
